@@ -1,8 +1,7 @@
 # Wandas GUI core
 
-A small, framework-independent TypeScript rendering kernel shared by
-[audio-wandas-analyzer](https://github.com/kasahart/audio-wandas-analyzer) and
-[ASD Insight](https://github.com/kasahart/asd-insight).
+A small, framework-independent TypeScript rendering kernel used by
+[audio-wandas-analyzer](https://github.com/kasahart/audio-wandas-analyzer).
 
 It provides max pooling over selected spectrogram cells, RGBA raster generation,
 palette interpolation, shared range/level types, and the plot chrome every
